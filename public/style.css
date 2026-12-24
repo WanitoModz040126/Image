@@ -1,0 +1,129 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f0f13;
+  color: #eaeaea;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 28px;
+  border-bottom: 1px solid #23232b;
+  background: #15151b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 { font-size: 20px; font-weight: 600; }
+
+.actions { display: flex; align-items: center; gap: 16px; }
+#count { color: #888; font-size: 14px; }
+
+.upload-btn {
+  background: #3b82f6;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background .15s;
+}
+.upload-btn:hover { background: #2563eb; }
+
+main#gallery {
+  padding: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #777;
+  padding: 60px 20px;
+  font-size: 15px;
+}
+.empty code {
+  background: #1e1e28;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #b4b4c8;
+}
+
+.card {
+  background: #1a1a22;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #26262e;
+  transition: transform .15s, border-color .15s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  border-color: #3a3a48;
+}
+
+.thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  background: #000;
+  overflow: hidden;
+}
+.thumb video,
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0,0,0,.75);
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.info { padding: 12px; }
+
+.name {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+.size { font-size: 11px; color: #777; margin-bottom: 10px; }
+
+.links { display: flex; gap: 6px; }
+.links button {
+  flex: 1;
+  background: #26262e;
+  color: #ccc;
+  border: 1px solid #35353f;
+  border-radius: 6px;
+  padding: 6px 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.links button:hover {
+  background: #35353f;
+  color: #fff;
+}
