@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 3000;
 const MEDIA_DIR = path.join(__dirname, 'media');
 const SERVER_VERSION = 'v3-fullfallback';
 
-// Files <= 10MB: ibigay buong 200 OK (iwas sa CDN 206 caching bug)
+// s <= 10MB: ibigay buong 200 OK (iwas sa CDN 206 caching bug)
 const AUTO_FULL_THRESHOLD = 10 * 1024 * 1024;
 
 app.set('trust proxy', 1);
